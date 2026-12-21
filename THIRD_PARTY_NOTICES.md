@@ -1,3 +1,9 @@
+# Third-Party Notices
+
+This project includes code from **enterprise-rag-assistant**, used under the MIT License below.
+
+---
+
 MIT License
 
 Copyright (c) 2026 Rakesh Ganapathy
